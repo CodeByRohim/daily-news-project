@@ -1,0 +1,22 @@
+/**
+ "use client" when use
+  button: add to cart,
+  page interative,
+  onClick event handle
+  hook: useState,useEffect,useClass,useMemo,usePathName
+"use server"
+
+ * */ 
+
+
+
+// api news data
+ https://newsapi.org/v2/everything?q=apple&from=2025-12-18&to=2025-12-18&sortBy=popularity&apiKey=1ad356ce8ef646d9895a5e8d7dd8b386
+
+ //api category data
+ https://newsapi.org/v2/top-headlines/sources?apiKey=1ad356ce8ef646d9895a5e8d7dd8b386
+
+//  newsdata.io
+https://newsdata.io/api/1/news?apikey=pub_17d2cf01b47d41d18d5aa005ee9a8769&q=india&language=en
+
+https://newsdata.io/api/1/latest?apikey=pub_17d2cf01b47d41d18d5aa005ee9a8769&q=categories
