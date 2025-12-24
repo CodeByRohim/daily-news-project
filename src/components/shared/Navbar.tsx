@@ -19,6 +19,7 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { useContext } from "react";
 import { ThemeContext } from "@/context/themeContext";
+import { MobileSidebar } from "./MobileSidebar";
 
 const Navbar = () => {
   const isMobile = useIsMobile();
@@ -71,8 +72,8 @@ const Navbar = () => {
             Daily News
           </Link>
         </div>
-        {/* navigation links */}
 
+        {/* navigation links */}
         <NavigationMenu viewport={isMobile} className="hidden md:block">
           <NavigationMenuList className="flex-wrap">
             <NavigationMenuItem>
@@ -164,10 +165,9 @@ const Navbar = () => {
         </div>
 
         {/* mobile menu button */}
-        <div className="md:hidden">
-          <Button size="icon-sm">
-            <Menu />
-          </Button>
+        <div className="md:hidden">       
+            {/* <Menu /> */}
+            <MobileSidebar isDarkMode={isDarkMode} tooggleTheme={tooggleTheme} />
         </div>
       </nav>
     </header>
